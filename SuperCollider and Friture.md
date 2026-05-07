@@ -5,22 +5,22 @@
 ## Daily Usage Setup
 
 1. Sound Prefs
-    1. Output: Multi-Output Device
-    1. Input: MacBook Pro Microphone
+    * Output: __Multi-Output Device__
+    * Input: __MacBook Pro Microphone__
 
-1. Audio Midi Setup (Audio Devices)
-    1. MacBook Pro Speakers (checked, unless speakers are sounding too)
-    1. BlackHole 16ch (checked)
-    1. OWC Thunderbolt 3 Audio Device (checked)
+1. __Audio Midi Setup__ (a.k.a. __Audio Devices__)
+    1. __MacBook Pro Speakers__ (checked, unless speakers are sounding too)
+    1. __BlackHole 16ch__ (checked)
+    1. __OWC Thunderbolt 3 Audio Device__ (checked)
 
 1. SuperCollider
-    1. Either open SuperCollider or set s.outDevice_ to "BlackHole 16ch" if already running
-    1. Start the Server
+    1. Either open SuperCollider or set `s.outDevice_ `to "__BlackHole 16ch__" if already running
+    1. Start the Server if not already running.
 
 1. Friture
     1. Open Friture
     1. Start a 2D Spectrogram
-    1. Open Settings and select "BlackHole 16ch"
+    1. Open Settings and select "__BlackHole 16ch__"
 
 
 ## Initial Setup
